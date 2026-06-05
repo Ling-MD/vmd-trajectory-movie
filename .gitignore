@@ -1,0 +1,58 @@
+﻿# GROMACS trajectories and checkpoints
+*.xtc
+*.trr
+*.cpt
+*.tpr
+*.edr
+
+# Large structure/intermediate files
+*.psf
+*.crd
+*.ndx
+*.gro
+*.pdb
+*.pdbqt
+
+# Archives and media
+*.zip
+*.bmp
+*.mp4
+*.png
+*.gif
+*.pse
+
+# Logs and temp
+*.log
+#*
+run.log
+
+# Analysis outputs
+*.csv
+*.xvg
+*.json
+*.docx
+*.pptx
+*.pdf
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+
+# Environments
+.micromamba/
+miniconda.exe
+
+# Secrets
+license.dat
+*.lic
+.env
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
